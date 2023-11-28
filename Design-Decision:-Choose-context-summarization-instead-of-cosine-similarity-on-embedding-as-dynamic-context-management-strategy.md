@@ -1,6 +1,6 @@
 # Overview
-`Cosine similarity` is a widely adopted way in applications like shell/command-line GPT as compared to text-based context summarization. 
-After much research around the implementation of the two, the finding below drove me to choose text-based context summarization over `cosine similarity`. 
+`Cosine similarity` is a widely adopted way in applications like shell/command-line GPT as compared to `text-based context summarization`. 
+After much research around the implementation of the two, the finding below drove me to choose `text-based context summarization` over `cosine similarity`. 
 
 # cosine similarity
 ## Pros
@@ -12,10 +12,10 @@ After much research around the implementation of the two, the finding below drov
 * Each round of message are treated independently, thus compromising the sequential characteristic of chats
 * Less intuitive to the user
 
-# text-based summarization
+# text-based context summarization
 ## Pros
 * Can be dispatched to LLM
-* Adaptive summarization, take the entire conversation into account
+* Adaptive summarization, takes the entire conversation into account
 * Summarization recipe can be configured in natural language
 
 ## Cons
