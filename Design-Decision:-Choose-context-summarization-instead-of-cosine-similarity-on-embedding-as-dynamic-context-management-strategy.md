@@ -21,3 +21,7 @@ After much research on the implementation of the two, the finding below drove me
 ## Cons
 * Cost, basically passing the entire conversations to LLM
 * Depend heavily on LLM to do the job well
+
+# Other Method
+* dynamic context window (First In First Out)
+* context summarization with relevance (tag each conversation with cosine similarity to the current command/request)
