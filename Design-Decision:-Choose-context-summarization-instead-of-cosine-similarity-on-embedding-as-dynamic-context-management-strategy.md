@@ -1,6 +1,6 @@
 # Overview
-`Cosine similarity` is a widely adopted way in applications like shell/command-line GPT as compared to `text-based context summarization`. 
-After much research around the implementation of the two, the finding below drove me to choose `text-based context summarization` over `cosine similarity`. 
+`Cosine similarity` is a widely adopted way in applications like shell/command-line GPT as compared to `text-based context summarization`.
+After much research on the implementation of the two, the finding below drove me to choose `text-based context summarization` over `cosine similarity` because the primary purpose of this project is to develop a chat-based agent which lives in the command-line environment. 
 
 # cosine similarity
 ## Pros
